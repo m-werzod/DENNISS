@@ -1,0 +1,405 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Cardo:ital,wght@0,400;0,700;1,400&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sora:wght@100..800&display=swap');
+@font-face {
+  font-family: 'Gilroy-Bold';
+  src: local('Gilroy-Bold'),
+       url('./fonts/Gilroy-Bold.woff2') format('woff2'),
+       url('./fonts/Gilroy-Bold.woff') format('woff'),
+       url('./fonts/Gilroy-Bold.ttf') format('truetype');
+  font-weight: normal; /* Or the specific weight if available in the file name */
+  font-style: normal;
+
+  @font-face {
+  font-family: 'Gilroy-Medium'; /* Choose a descriptive name for your font family */
+  src: local('Gilroy-Medium'), /* Optional: for local installations */
+       url('./fonts/Gilroy-Medium.woff2') format('woff2'), /* Preferred modern format */
+       url('./fonts/Gilroy-Medium.woff') format('woff'),
+       url('./fonts/Gilroy-Medium.ttf') format('truetype');
+  font-weight: 500; /* Corresponds to 'medium' weight */
+  font-style: normal;
+}
+}
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+:root{
+--font-famility-gildon:'Gilroy-Bold', sans-serif;
+--font-family-mediumg:'Gilroy-Medium', sans-serif; 
+--first-textcolor:#828282;
+--dark-color:#070707;
+--backgroundcolor:#F6F6F6;
+--Font-family-Anton:"Anton", sans-serif;
+  
+}
+
+header{
+    margin-top: 33px;
+    display: flex;
+    padding-bottom: 33px;
+    justify-content: space-between;
+    border-bottom: solid 1px var(--first-textcolor);
+}
+header a{
+font-family: var(--font-famility-gildon);
+text-decoration: none;
+color: var(--first-textcolor);
+font-weight: 400;
+font-size: 18px;
+}
+header a:hover{
+    color: blue;
+}
+.wrappero3{
+    display: flex;
+    justify-content: space-between;
+}
+.wrappero3 img{
+height:65px;
+margin-top: 70px;
+}
+
+.one{
+    display: flex;
+    flex-direction: column;
+    margin-top: 40px;
+}
+.one p{
+font-family: var(--font-famility-gildon);
+font-weight: 600;
+font-size: 47.34px;
+color: var(--dark-color);
+}
+.two{
+    display: flex;
+    flex-direction: column;
+    margin-top: 95px;
+}
+.two p{
+font-family: var(--font-family-mediumg);
+font-weight: 400;
+font-size: 18px;
+color: var(--dark-color);
+}
+#bimg{
+width: 100%;
+height: 8%;
+margin-top: 50px;
+margin-bottom: 105px;
+}
+
+.secondpart{
+    width: 100%;
+    height: 506px;
+    background-color: var(--backgroundcolor);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.text-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.text p{
+font-family:var(--font-family-mediumg);
+font-weight: 400;
+font-size: 18px;
+color: var(--dark-color);
+}
+.secondpart h2{
+font-family:var(--font-famility-gildon);
+font-weight: 700;
+font-size: 34px;
+text-align: center;
+color: var(--dark-color);
+margin-bottom: 20px;
+}
+
+
+
+.skil{
+font-family: var(--font-famility-gildon);
+font-weight: 600;
+font-size: 34px;
+text-align: center;
+color: var(--dark-color);
+margin-top: 91px;
+padding-bottom: 49px;
+}
+.skil2{
+font-family:var(--font-family-mediumg);
+font-weight: 400;
+font-size: 18px;
+text-align: center;
+color: var(--dark-color);
+padding-bottom: 53px;
+}
+.skil:hover{
+    transform: scale(1.1);
+}
+.skil2:hover{
+    color: blue;
+}
+.icons{
+    display: flex;
+    justify-content: space-between;
+}
+#frth{
+    width: 58px;
+    height:89px;
+}
+#frth:hover{
+ transform: scale(1.1);
+}
+.icon{
+    width: 89px;
+    height: 89px;
+    margin-left: -10px;
+}
+.icon:hover{
+    transform: scale(1.1);
+}
+.texti{
+    display: flex;
+    justify-content: space-between;
+}
+.texti p{
+text-align: center;
+font-family: var(--font-famility-gildon);
+font-weight: 400;
+font-size: 14px;
+color: var(--first-textcolor);
+margin-top: 28px;
+padding-bottom: 41px;
+}
+.texti p:hover{
+    color:blue;
+}
+#Figma{
+    margin-right: 10px;
+}
+.stars{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 110px;
+}
+.on{
+    display: flex;
+    gap:10px;
+    margin-right: -50px;
+}
+.on img{
+    width: 26px;
+    height: 26px;
+}
+.on img:hover{
+    transform: scale(1.1);
+}
+#ps{
+    margin-left: -40px;
+}
+
+.mainw{
+    width: 100%;
+    border: solid 1px black;
+    margin-bottom: 40px;
+}
+.article{
+    display: flex;
+    padding-bottom: 50px;
+}
+.menu{
+    width: 80px;
+    height: 80px;
+    padding-bottom: 20px;
+}
+.part1{
+background-color:#ffff;
+width: 33%;
+height: 550px;
+padding-top: 45px;
+margin-left: 2%;
+}
+.part1 h1{
+    font-family: var(--font-famility-gildon);
+    font-size: 50px;
+    margin-top: 10px;
+}
+
+.part2{
+    background-image: url(./images/hair-woman-model-portrait.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 33%;
+    height: 550px;
+}
+.part2 h1{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-family: var(--font-famility-gildon);
+    font-size: 40px;
+    font-weight: 600;
+    padding-top: 200px;
+    padding-left: 20px;
+}
+.part3{
+    width: 33%;
+    background-color: #ffff;
+    height: 550px;
+    padding-top: 10%;
+}
+.part3 h2 {
+    font-family: var(--font-famility-gildon);
+    color: var(--dark-color);
+    font-size: 20px;
+    font-weight: 700;
+    margin-left: 38%;
+}
+.r{
+    width: 20px;
+    height: 20px;
+}
+.txt{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-left: 40px;
+    margin-top: 80px;
+}
+
+.txt p{
+    font-size: 15px;
+    color: var(--first-textcolor);
+    font-family: var(--font-family-mediumg);
+}
+.txt span{
+    font-family: var(--font-famility-gildon);
+    color: var(--dark-color);
+    font-size: 30px;
+    font-weight: 700;
+}
+.wrp{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 200px;
+}
+.wrp h3{
+    margin-top: 10px;
+}
+.dr{
+  width: 201px;height: 40px;  
+  margin-left: -50px;
+}
+.socials{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 40px;
+    margin-left: 2%;
+    margin-right: 2%;
+}
+.socials a {
+    text-decoration: none;
+    color: var(--first-textcolor);
+}
+.socials a:hover{
+    color: blue;
+}
+
+.sarlavha{
+font-family:var(--font-family-mediumg);
+font-weight: 400;
+font-size: 25px;
+text-align: center;
+text-decoration: underline;
+color: black;
+display: flex;
+justify-content: center;
+margin-bottom: 99px;
+}
+.sarlavha:hover{
+    color: blue;
+}
+.reb{
+    width: 100%;
+    height: 650px;
+    margin-bottom: 45px;
+}
+.aa{
+font-family: var(--font-famility-gildon);
+font-weight: 700;
+font-size: 34px;
+text-align: center;
+color:var(--dark-color);
+}
+footer h3{
+ font-family:var(--font-family-mediumg);
+font-weight: 400;
+font-size: 18px;
+text-align: center;
+}
+footer button{
+width: 180px;
+height: 42px;
+background-color: var(--dark-color);
+ color: #ffff;
+font-family: var(--font-famility-gildon);
+font-weight: 400;
+font-size: 18px;
+text-align: center;
+border-radius: 50px;
+margin-left: 1050px;
+}
+.platform{
+    display: flex;
+    gap: 61px;
+    margin-left: 970px;
+    margin-top: 50px;
+}
+.platform img{
+    width: 40px;
+    height: 40px;
+}
+.ey{
+font-family:var(--font-family-mediumg);
+font-weight: 400;
+font-size: 14px;
+text-align: center;
+color: var(--first-textcolor);
+}
+footer{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    width: 100%;
+    height: 600px;
+    background-color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
